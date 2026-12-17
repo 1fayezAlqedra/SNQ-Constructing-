@@ -27,7 +27,7 @@ const quickDivisions = [
       backgroundImage: `url(${heroPatternBg})`,
       '--hover-bg': `url(${hoverBgImg})`
     }"
-    class="relative w-full min-h-fit lg:min-h-[calc(100svh-6.5rem)] flex flex-col lg:flex-row items-center bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#F5EFE6] overflow-hidden"
+    class="relative w-full min-h-fit lg:min-h-[calc(100svh-6.5rem)] flex flex-col lg:flex-row items-center bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#26292E] overflow-hidden"
   >
     <!-- Soft light wash to calm down heavy texture repetition -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[#F5EFE6]/10" />
@@ -50,9 +50,9 @@ const quickDivisions = [
     <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
       <div class="max-w-2xl lg:max-w-xl xl:max-w-2xl">
         <!-- Top Brand Badge -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/30 mb-5">
-          <span class="w-2 h-2 rounded-full bg-[#C87D3E]" />
-          <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#F5EFE6]">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5E7EB]/85 border-2 border-[#3A3F47]/40 mb-5">
+          <span class="w-2 h-2 rounded-full bg-[#4B5563]" />
+          <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#26292E]">
             {{ t('hero.badge') }}
           </span>
         </div>
@@ -60,21 +60,21 @@ const quickDivisions = [
         <!-- Main Headline -->
         <h1
           id="hero-heading"
-          class="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#F5EFE6] leading-[1.35] lg:leading-[1.2] tracking-normal"
+          class="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-[#26292E] leading-[1.35] lg:leading-[1.2] tracking-normal"
         >
           {{ t('hero.title') }}
         </h1>
 
         <!-- Subtitle -->
-        <p class="mt-4 sm:mt-5 text-base sm:text-lg text-[#F5EFE6]/90 leading-[1.7] max-w-xl font-bold tracking-normal">
+        <p class="mt-4 sm:mt-5 text-base sm:text-lg text-[#3A3F47] leading-[1.7] max-w-xl font-bold tracking-normal">
           {{ t('hero.subtitle') }}
         </p>
 
-        <!-- Primary & Secondary Call-to-Action Buttons -->
+        <!-- Primary & Secondary Call-to-Action Buttons (Grayscale Range) -->
         <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
           <a
             href="#inquiry"
-            class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-[#9A5B2A] hover:bg-[#7E481F] text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal shadow-md transition-all duration-200"
+            class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-[#525862] hover:bg-[#3A3F47] text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal border border-[#3A3F47]/50 shadow-md transition-all duration-200"
           >
             <span>{{ t('hero.primaryCta') }}</span>
             <svg
@@ -92,26 +92,26 @@ const quickDivisions = [
 
           <a
             href="#projects"
-            class="hero-light-hover inline-flex items-center justify-center px-7 py-4 rounded-xl bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/35 text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200"
+            class="hero-gray-hover inline-flex items-center justify-center px-7 py-4 rounded-xl bg-[#E5E7EB]/85 border-2 border-[#4B5563]/45 text-[#26292E] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200"
           >
             {{ t('hero.secondaryCta') }}
           </a>
         </div>
 
         <!-- Key Company Metrics (Aligned properly in both RTL & LTR) -->
-        <div class="mt-8 sm:mt-10 pt-6 border-t border-[#F5EFE6]/20 grid grid-cols-3 gap-4 sm:gap-6 max-w-lg">
+        <div class="mt-8 sm:mt-10 pt-6 border-t border-[#3A3F47]/20 grid grid-cols-3 gap-4 sm:gap-6 max-w-lg">
           <div
             v-for="stat in stats"
             :key="stat.labelKey"
             class="flex flex-col items-start text-start"
           >
             <span
-              class="inline-block w-fit text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#F5EFE6] leading-none"
+              class="inline-block w-fit text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#26292E] leading-none"
               dir="ltr"
             >
               {{ stat.value }}
             </span>
-            <span class="mt-2 text-xs sm:text-sm font-bold text-[#F5EFE6]/85 tracking-normal">
+            <span class="mt-2 text-xs sm:text-sm font-bold text-[#3A3F47] tracking-normal">
               {{ t(stat.labelKey) }}
             </span>
           </div>
@@ -119,12 +119,12 @@ const quickDivisions = [
       </div>
 
       <!-- Quick Division Pills Bar at Bottom -->
-      <div class="mt-8 sm:mt-12 pt-5 border-t border-[#F5EFE6]/20 flex flex-wrap items-center gap-2.5 sm:gap-3">
+      <div class="mt-8 sm:mt-12 pt-5 border-t border-[#3A3F47]/20 flex flex-wrap items-center gap-2.5 sm:gap-3">
         <a
           v-for="item in quickDivisions"
           :key="item.key"
           :href="item.href"
-          class="hero-light-hover px-4 py-2 rounded-lg bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/25 text-[#F5EFE6] text-xs sm:text-sm font-extrabold tracking-normal backdrop-blur-[2px] transition-all duration-200"
+          class="hero-gray-hover px-4 py-2 rounded-lg bg-[#E5E7EB]/85 border-2 border-[#4B5563]/35 text-[#26292E] text-xs sm:text-sm font-extrabold tracking-normal backdrop-blur-[2px] transition-all duration-200"
         >
           {{ t(item.key) }}
         </a>
@@ -134,15 +134,15 @@ const quickDivisions = [
 </template>
 
 <style scoped>
-/* Light hover background with rich brown text */
-.hero-light-hover:hover {
-  background-color: #F5EFE6;
+/* Grayscale hover state */
+.hero-gray-hover:hover {
+  background-color: #3A3F47;
   background-image: var(--hover-bg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  border-color: #4A2C18;
-  color: #4A2C18;
+  border-color: #26292E;
+  color: #F5EFE6;
 }
 
 /* Mobile/tablet vertical fade into the marble background */

@@ -73,9 +73,10 @@ function handleViewMore() {
     aria-labelledby="marble-heading"
     :style="{
       backgroundImage: `url(${patternBg})`,
+      '--site-bg': `url(${patternBg})`,
       '--hover-bg': `url(${hoverBgImg})`
     }"
-    class="relative w-full py-16 sm:py-20 lg:py-24 bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#F5EFE6] border-t border-[#F5EFE6]/15 overflow-x-clip"
+    class="relative w-full py-16 sm:py-20 lg:py-24 bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#26292E] border-t border-[#3A3F47]/15 overflow-x-clip"
   >
     <!-- Soft light wash to calm down heavy texture repetition -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[#F5EFE6]/10" />
@@ -85,21 +86,21 @@ function handleViewMore() {
       <!-- Section Header -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div class="max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/30 mb-4">
-            <span class="w-2 h-2 rounded-full bg-[#C87D3E]" />
-            <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#F5EFE6]">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5E7EB]/85 border-2 border-[#3A3F47]/35 mb-4">
+            <span class="w-2 h-2 rounded-full bg-[#4B5563]" />
+            <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#26292E]">
               {{ t('marble.badge') }}
             </span>
           </div>
 
           <h2
             id="marble-heading"
-            class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5EFE6] leading-[1.35] lg:leading-[1.25] tracking-normal"
+            class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#26292E] leading-[1.35] lg:leading-[1.25] tracking-normal"
           >
             {{ t('marble.title') }}
           </h2>
 
-          <p class="mt-4 text-base sm:text-lg text-[#F5EFE6]/90 leading-[1.75] font-bold tracking-normal">
+          <p class="mt-4 text-base sm:text-lg text-[#3A3F47] leading-[1.75] font-bold tracking-normal">
             {{ t('marble.description') }}
           </p>
         </div>
@@ -108,7 +109,7 @@ function handleViewMore() {
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
           <a
             href="#inquiry"
-            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#9A5B2A] hover:bg-[#7E481F] text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal shadow-md transition-all duration-200 whitespace-nowrap"
+            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#4B5563] hover:bg-[#374151] text-[#F9FAFB] font-extrabold text-sm sm:text-base tracking-normal border border-[#26292E]/40 shadow-md transition-all duration-200 whitespace-nowrap"
           >
             <span>{{ t('marble.cta') }}</span>
             <svg
@@ -126,20 +127,20 @@ function handleViewMore() {
 
           <a
             href="#projects"
-            class="marble-light-hover inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/35 text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200 whitespace-nowrap"
+            class="marble-gray-hover inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#E5E7EB]/85 border-2 border-[#4B5563]/40 text-[#26292E] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200 whitespace-nowrap"
           >
             {{ t('marble.secondaryCta') }}
           </a>
         </div>
       </div>
 
-      <!-- Framed Symmetrical Overlapping Marble Slabs Showcase -->
-      <div class="mt-9 sm:mt-11 max-w-5xl mx-auto rounded-2xl bg-[#4A2C18]/55 border-2 border-[#F5EFE6]/25 p-5 sm:p-7 shadow-sm">
-        <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-[#F5EFE6]/20">
-          <span class="text-sm sm:text-base font-extrabold text-[#F5EFE6] tracking-normal">
+      <!-- Framed Symmetrical Overlapping Marble Slabs Showcase (Dark Background) -->
+      <div class="mt-9 sm:mt-11 max-w-5xl mx-auto rounded-2xl bg-[#181A1F]/88 border-2 border-[#4B5563]/45 p-5 sm:p-7 text-[#F9FAFB] shadow-md">
+        <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-[#E5E7EB]/15">
+          <span class="text-sm sm:text-base font-extrabold text-[#F9FAFB] tracking-normal">
             {{ locale === 'ar' ? 'مجموعة مختارة' : 'Curated Selection' }}
           </span>
-          <span class="text-xs font-extrabold text-[#E2A979]">
+          <span class="text-xs font-extrabold text-[#D1D5DB]">
             {{ slabs.length }} {{ locale === 'ar' ? 'خامات' : 'slabs' }}
           </span>
         </div>
@@ -154,9 +155,9 @@ function handleViewMore() {
               :aria-label="getSlabName(slab)"
               :style="{ zIndex: index + 1 }"
               :class="[
-                'slab-showcase-card group relative aspect-square w-full rounded-xl overflow-hidden flex flex-col justify-end text-start border-2 border-[#F5EFE6]/80 shadow-[0_10px_20px_rgba(20,10,4,0.45)] cursor-pointer focus:outline-none',
+                'slab-showcase-card group relative aspect-square w-full rounded-xl overflow-hidden flex flex-col justify-end text-start border-2 border-[#F3F4F6]/85 shadow-[0_10px_20px_rgba(0,0,0,0.55)] cursor-pointer focus:outline-none',
                 index % 2 === 1 ? '-ms-4 sm:-ms-5' : 'ms-0',
-                'hover:!z-40 hover:scale-110 hover:-translate-y-1.5 hover:border-[#E2A979] hover:shadow-[0_18px_30px_rgba(20,10,4,0.65)]'
+                'hover:!z-40 hover:scale-110 hover:-translate-y-1.5 hover:border-[#D1D5DB] hover:shadow-[0_18px_30px_rgba(0,0,0,0.75)]'
               ]"
             >
               <img
@@ -167,11 +168,11 @@ function handleViewMore() {
 
               <span
                 aria-hidden="true"
-                class="absolute inset-0 bg-gradient-to-t from-[#4A2C18]/90 via-[#4A2C18]/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200"
+                class="absolute inset-0 bg-gradient-to-t from-[#181A1F]/90 via-[#181A1F]/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200"
               />
 
               <div class="relative z-10 p-2.5 sm:p-3 opacity-0 translate-y-1.5 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200">
-                <span class="block text-[11px] sm:text-xs font-extrabold text-[#F5EFE6] leading-snug tracking-normal drop-shadow-xs">
+                <span class="block text-[11px] sm:text-xs font-extrabold text-[#F9FAFB] leading-snug tracking-normal drop-shadow-xs">
                   {{ getSlabName(slab) }}
                 </span>
               </div>
@@ -183,7 +184,7 @@ function handleViewMore() {
           <button
             type="button"
             @click="handleViewMore"
-            class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-[#9A5B2A] hover:bg-[#7E481F] text-[#F5EFE6] font-extrabold text-sm tracking-normal shadow-md transition-all duration-200 cursor-pointer"
+            class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-[#6B7280] hover:bg-[#808896] text-[#111214] font-extrabold text-sm tracking-normal border border-[#9CA3AF]/50 shadow-md transition-all duration-200 cursor-pointer"
           >
             <span>{{ t('marble.viewMore') }}</span>
             <svg
@@ -201,32 +202,32 @@ function handleViewMore() {
         </div>
       </div>
 
-      <!-- Core Marble, Granite & Waterjet Applications -->
+      <!-- Core Marble, Granite & Waterjet Applications (Dark default -> Light hover) -->
       <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
         <article
           v-for="app in applications"
           :key="app.key"
-          class="marble-light-hover group rounded-2xl bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/25 p-6 transition-all duration-300"
+          class="marble-card-surface group rounded-2xl border-2 border-[#4B5563]/45 p-6 transition-all duration-300 shadow-sm"
         >
-          <div class="w-12 h-12 rounded-xl bg-[#9A5B2A] group-hover:bg-[#4A2C18] text-[#F5EFE6] flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-105">
+          <div class="w-12 h-12 rounded-xl bg-[#6B7280] group-hover:bg-[#374151] text-[#111214] group-hover:text-[#F9FAFB] flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-105">
             <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" :d="app.icon" />
             </svg>
           </div>
 
-          <h3 class="text-lg sm:text-xl font-extrabold text-[#F5EFE6] group-hover:text-[#4A2C18] leading-[1.4] tracking-normal transition-colors duration-200">
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#F9FAFB] group-hover:text-[#26292E] leading-[1.4] tracking-normal transition-colors duration-200">
             {{ t(`marble.applications.${app.key}.title`) }}
           </h3>
 
-          <p class="mt-2.5 text-sm sm:text-[15px] text-[#F5EFE6]/90 group-hover:text-[#4A2C18] leading-[1.75] font-bold tracking-normal transition-colors duration-200">
+          <p class="mt-2.5 text-sm sm:text-[15px] text-[#E5E7EB] group-hover:text-[#3A3F47] leading-[1.75] font-bold tracking-normal transition-colors duration-200">
             {{ t(`marble.applications.${app.key}.desc`) }}
           </p>
         </article>
       </div>
 
       <!-- Finishes Bar -->
-      <div class="mt-10 pt-6 border-t border-[#F5EFE6]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <span class="text-sm font-extrabold text-[#F5EFE6] tracking-normal">
+      <div class="mt-10 pt-6 border-t border-[#3A3F47]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <span class="text-sm font-extrabold text-[#26292E] tracking-normal">
           {{ t('marble.finishesTitle') }}:
         </span>
 
@@ -234,7 +235,7 @@ function handleViewMore() {
           <span
             v-for="finish in $tm('marble.finishes')"
             :key="finish"
-            class="marble-light-hover px-3.5 py-1.5 rounded-lg bg-[#4A2C18]/75 border-2 border-[#F5EFE6]/25 text-xs sm:text-sm font-extrabold text-[#F5EFE6] tracking-normal transition-all duration-200"
+            class="marble-gray-hover px-3.5 py-1.5 rounded-lg bg-[#E5E7EB]/85 border-2 border-[#3A3F47]/25 text-xs sm:text-sm font-extrabold text-[#26292E] tracking-normal transition-all duration-200"
           >
             {{ finish }}
           </span>
@@ -250,14 +251,36 @@ function handleViewMore() {
   transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease, border-color 200ms ease;
 }
 
-/* Light hover background with rich brown text */
-.marble-light-hover:hover {
-  background-color: #F5EFE6;
+/* Default card state: dark background image with light text */
+.marble-card-surface {
+  position: relative;
   background-image: var(--hover-bg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  border-color: #4A2C18;
-  color: #4A2C18;
+  background-color: #181A1F;
+  color: #F9FAFB;
+}
+
+/* Hover state: light site background with dark gray text */
+.marble-card-surface:hover {
+  background-image: var(--site-bg);
+  background-repeat: repeat;
+  background-size: 420px 420px;
+  background-position: top center;
+  background-color: #E5E7EB;
+  border-color: #3A3F47;
+  color: #26292E;
+}
+
+/* Grayscale hover state */
+.marble-gray-hover:hover {
+  background-color: #3A3F47;
+  background-image: var(--hover-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-color: #26292E;
+  color: #F3F4F6;
 }
 </style>

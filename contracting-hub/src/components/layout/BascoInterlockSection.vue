@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue';
 import { useI18n } from 'vue-i18n';
+import bgPatternImg from '../../assets/Navbar/Bg-img.jpg';
 import hoverBgImg from '../../assets/Navbar/hover-bg.jpg';
 
 import interlock1 from '../../assets/interlock/interlock.jpg';
@@ -80,30 +81,31 @@ function getItemName(item) {
     id="interlock"
     aria-labelledby="basco-interlock-heading"
     :style="{
+      '--site-bg': `url(${bgPatternImg})`,
       '--hover-bg': `url(${hoverBgImg})`
     }"
-    class="relative w-full py-16 sm:py-20 lg:py-24 bg-[#F5EFE6] text-[#4A2C18] border-t border-[#4A2C18]/15 overflow-x-clip"
+    class="relative w-full py-16 sm:py-20 lg:py-24 bg-[#bec1c2] text-[#26292E] border-t border-[#3A3F47]/15 overflow-x-clip"
   >
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Section Header -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div class="max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F5EFE6]/90 border-2 border-[#4A2C18]/25 mb-4">
-            <span class="w-2 h-2 rounded-full bg-[#9A5B2A]" />
-            <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#4A2C18]">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5E7EB] border-2 border-[#3A3F47]/30 mb-4">
+            <span class="w-2 h-2 rounded-full bg-[#4B5563]" />
+            <span class="text-xs sm:text-sm font-extrabold tracking-normal text-[#26292E]">
               {{ t('bascoInterlock.badge') }}
             </span>
           </div>
 
           <h2
             id="basco-interlock-heading"
-            class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#4A2C18] leading-[1.35] lg:leading-[1.25] tracking-normal"
+            class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#26292E] leading-[1.35] lg:leading-[1.25] tracking-normal"
           >
             {{ t('bascoInterlock.title') }}
           </h2>
 
-          <p class="mt-4 text-base sm:text-lg text-[#4A2C18]/90 leading-[1.75] font-bold tracking-normal">
+          <p class="mt-4 text-base sm:text-lg text-[#3A3F47] leading-[1.75] font-bold tracking-normal">
             {{ t('bascoInterlock.description') }}
           </p>
         </div>
@@ -112,7 +114,7 @@ function getItemName(item) {
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
           <a
             href="#inquiry"
-            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#9A5B2A] hover:bg-[#7E481F] text-[#F5EFE6] font-extrabold text-sm sm:text-base tracking-normal shadow-md transition-all duration-200 whitespace-nowrap"
+            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#4B5563] hover:bg-[#374151] text-[#F9FAFB] font-extrabold text-sm sm:text-base tracking-normal border border-[#26292E]/40 shadow-md transition-all duration-200 whitespace-nowrap"
           >
             <span>{{ t('bascoInterlock.cta') }}</span>
             <svg
@@ -130,7 +132,7 @@ function getItemName(item) {
 
           <a
             href="#projects"
-            class="paving-dark-hover inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#F5EFE6]/85 border-2 border-[#4A2C18]/35 text-[#4A2C18] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200 whitespace-nowrap"
+            class="paving-gray-hover inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#E5E7EB]/85 border-2 border-[#4B5563]/40 text-[#26292E] font-extrabold text-sm sm:text-base tracking-normal transition-all duration-200 whitespace-nowrap"
           >
             {{ t('bascoInterlock.secondaryCta') }}
           </a>
@@ -147,8 +149,8 @@ function getItemName(item) {
           :class="[
             'px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold tracking-normal border-2 transition-all duration-200 cursor-pointer',
             activeTab === tab
-              ? 'bg-[#9A5B2A] text-[#F5EFE6] border-[#9A5B2A] shadow-sm'
-              : 'paving-dark-hover bg-[#F5EFE6]/85 text-[#4A2C18] border-[#4A2C18]/30'
+              ? 'bg-[#374151] text-[#F9FAFB] border-[#26292E] shadow-sm'
+              : 'paving-gray-hover bg-[#E5E7EB]/85 text-[#26292E] border-[#3A3F47]/30'
           ]"
         >
           {{ t(`bascoInterlock.tabs.${tab}`) }}
@@ -165,35 +167,35 @@ function getItemName(item) {
         <article
           v-for="div in visibleDivisions"
           :key="div.id"
-          class="paving-dark-hover group rounded-2xl bg-[#F5EFE6]/90 border-2 border-[#4A2C18]/25 p-6 sm:p-8 transition-all duration-300 shadow-xs"
+          class="paving-card-surface group rounded-2xl border-2 border-[#3A3F47]/25 p-6 sm:p-8 transition-all duration-300 shadow-xs"
         >
           <div class="flex items-start justify-between gap-4">
-            <div class="w-12 h-12 rounded-xl bg-[#9A5B2A] group-hover:bg-[#C87D3E] text-[#F5EFE6] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-105">
+            <div class="w-12 h-12 rounded-xl bg-[#4B5563] group-hover:bg-[#9CA3AF] text-[#F9FAFB] group-hover:text-[#181A1F] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-105">
               <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" :d="div.icon" />
               </svg>
             </div>
 
-            <span class="px-3 py-1 rounded-full bg-[#4A2C18]/10 group-hover:bg-[#F5EFE6]/15 text-xs font-extrabold text-[#9A5B2A] group-hover:text-[#E2A979] transition-colors duration-200">
+            <span class="px-3 py-1 rounded-full bg-[#E5E7EB] group-hover:bg-[#374151]/80 text-xs font-extrabold text-[#3A3F47] group-hover:text-[#F3F4F6] transition-colors duration-200">
               {{ div.id === 'basco' ? 'BASCO' : 'INTERLOCK' }}
             </span>
           </div>
 
-          <h3 class="mt-5 text-xl sm:text-2xl font-extrabold text-[#4A2C18] group-hover:text-[#F5EFE6] leading-[1.35] tracking-normal transition-colors duration-200">
+          <h3 class="mt-5 text-xl sm:text-2xl font-extrabold text-[#26292E] group-hover:text-[#F9FAFB] leading-[1.35] tracking-normal transition-colors duration-200">
             {{ t(div.titleKey) }}
           </h3>
 
-          <p class="mt-2.5 text-sm sm:text-base text-[#4A2C18]/90 group-hover:text-[#F5EFE6]/90 leading-[1.75] font-bold tracking-normal transition-colors duration-200">
+          <p class="mt-2.5 text-sm sm:text-base text-[#3A3F47] group-hover:text-[#E5E7EB] leading-[1.75] font-bold tracking-normal transition-colors duration-200">
             {{ t(div.descKey) }}
           </p>
 
-          <ul class="mt-5 space-y-2.5 pt-4 border-t border-[#4A2C18]/15 group-hover:border-[#F5EFE6]/15">
+          <ul class="mt-5 space-y-2.5 pt-4 border-t border-[#3A3F47]/15 group-hover:border-[#E5E7EB]/20">
             <li
               v-for="pointKey in div.points"
               :key="pointKey"
-              class="flex items-start gap-2.5 text-xs sm:text-sm font-extrabold text-[#4A2C18]/90 group-hover:text-[#F5EFE6]/90 tracking-normal transition-colors duration-200"
+              class="flex items-start gap-2.5 text-xs sm:text-sm font-extrabold text-[#3A3F47] group-hover:text-[#E5E7EB] tracking-normal transition-colors duration-200"
             >
-              <span class="mt-0.5 w-4 h-4 rounded-full bg-[#9A5B2A] group-hover:bg-[#C87D3E] text-[#F5EFE6] flex items-center justify-center shrink-0 transition-colors duration-200">
+              <span class="mt-0.5 w-4 h-4 rounded-full bg-[#4B5563] group-hover:bg-[#9CA3AF] text-[#F9FAFB] group-hover:text-[#181A1F] flex items-center justify-center shrink-0 transition-colors duration-200">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-2.5 h-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
@@ -205,13 +207,13 @@ function getItemName(item) {
       </div>
 
       <!-- Curated Sample Showcase (6 Samples - 3x2) -->
-      <div class="mt-9 sm:mt-11 max-w-5xl mx-auto rounded-2xl bg-[#F5EFE6]/90 border-2 border-[#4A2C18]/25 p-5 sm:p-7 shadow-xs">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-6 border-b border-[#4A2C18]/15">
+      <div class="mt-9 sm:mt-11 max-w-5xl mx-auto rounded-2xl bg-[#E5E7EB]/85 border-2 border-[#3A3F47]/25 p-5 sm:p-7 shadow-xs">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-6 border-b border-[#3A3F47]/15">
           <div>
-            <span class="block text-sm sm:text-base font-extrabold text-[#4A2C18]">
+            <span class="block text-sm sm:text-base font-extrabold text-[#26292E]">
               {{ locale === 'ar' ? 'عينة مختارة من النماذج' : 'Selected Sample Finishes' }}
             </span>
-            <span class="block mt-0.5 text-xs font-bold text-[#4A2C18]/75">
+            <span class="block mt-0.5 text-xs font-bold text-[#3A3F47]/85">
               {{
                 locale === 'ar'
                   ? 'نماذج توضيحية من خياراتنا، وتتوفر لدينا تشكيلة أوسع من الأشكال والألوان'
@@ -220,7 +222,7 @@ function getItemName(item) {
             </span>
           </div>
 
-          <span class="inline-flex items-center self-start sm:self-center px-3 py-1 rounded-full bg-[#4A2C18]/10 text-xs font-extrabold text-[#9A5B2A] shrink-0">
+          <span class="inline-flex items-center self-start sm:self-center px-3 py-1 rounded-full bg-[#D1D5DB] text-xs font-extrabold text-[#26292E] shrink-0">
             {{ locale === 'ar' ? 'عينة توضيحية' : 'Sample Preview' }}
           </span>
         </div>
@@ -232,7 +234,7 @@ function getItemName(item) {
             type="button"
             @click="emit('select-interlock', item)"
             :aria-label="getItemName(item)"
-            class="group relative aspect-[4/3] w-full rounded-xl overflow-hidden border-2 border-[#4A2C18]/25 hover:border-[#9A5B2A] shadow-xs hover:shadow-lg transition-all duration-300 cursor-pointer focus:outline-none text-start"
+            class="group relative aspect-[4/3] w-full rounded-xl overflow-hidden border-2 border-[#3A3F47]/25 hover:border-[#4B5563] shadow-xs hover:shadow-lg transition-all duration-300 cursor-pointer focus:outline-none text-start"
           >
             <img
               :src="item.image"
@@ -242,11 +244,11 @@ function getItemName(item) {
 
             <span
               aria-hidden="true"
-              class="absolute inset-0 bg-gradient-to-t from-[#241309]/90 via-[#241309]/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200"
+              class="absolute inset-0 bg-gradient-to-t from-[#181A1F]/90 via-[#181A1F]/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200"
             />
 
             <div class="relative z-10 h-full p-3 sm:p-4 flex flex-col justify-end opacity-0 translate-y-1.5 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200">
-              <span class="text-xs sm:text-sm font-extrabold text-[#F5EFE6] leading-snug">
+              <span class="text-xs sm:text-sm font-extrabold text-[#F9FAFB] leading-snug">
                 {{ getItemName(item) }}
               </span>
             </div>
@@ -257,7 +259,7 @@ function getItemName(item) {
           <button
             type="button"
             @click="emit('view-more', activeTab)"
-            class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-[#9A5B2A] hover:bg-[#7E481F] text-[#F5EFE6] font-extrabold text-sm tracking-normal shadow-md transition-all duration-200 cursor-pointer"
+            class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-[#4B5563] hover:bg-[#374151] text-[#F9FAFB] font-extrabold text-sm tracking-normal border border-[#26292E]/40 shadow-md transition-all duration-200 cursor-pointer"
           >
             <span>{{ locale === 'ar' ? 'عرض جميع النماذج' : 'View Full Catalog' }}</span>
             <svg
@@ -280,27 +282,27 @@ function getItemName(item) {
         <article
           v-for="app in applications"
           :key="app.key"
-          class="paving-dark-hover group rounded-2xl bg-[#F5EFE6]/90 border-2 border-[#4A2C18]/25 p-6 sm:p-7 transition-all duration-300 shadow-xs"
+          class="paving-card-surface group rounded-2xl border-2 border-[#3A3F47]/25 p-6 sm:p-7 transition-all duration-300 shadow-xs"
         >
-          <div class="w-12 h-12 rounded-xl bg-[#9A5B2A] group-hover:bg-[#C87D3E] text-[#F5EFE6] flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-105">
+          <div class="w-12 h-12 rounded-xl bg-[#4B5563] group-hover:bg-[#9CA3AF] text-[#F9FAFB] group-hover:text-[#181A1F] flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-105">
             <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" :d="app.icon" />
             </svg>
           </div>
 
-          <h3 class="text-lg sm:text-xl font-extrabold text-[#4A2C18] group-hover:text-[#F5EFE6] leading-[1.4] tracking-normal transition-colors duration-200">
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#26292E] group-hover:text-[#F9FAFB] leading-[1.4] tracking-normal transition-colors duration-200">
             {{ t(`bascoInterlock.applications.${app.key}.title`) }}
           </h3>
 
-          <p class="mt-2.5 text-sm sm:text-[15px] text-[#4A2C18]/90 group-hover:text-[#F5EFE6]/90 leading-[1.75] font-bold tracking-normal transition-colors duration-200">
+          <p class="mt-2.5 text-sm sm:text-[15px] text-[#3A3F47] group-hover:text-[#E5E7EB] leading-[1.75] font-bold tracking-normal transition-colors duration-200">
             {{ t(`bascoInterlock.applications.${app.key}.desc`) }}
           </p>
         </article>
       </div>
 
       <!-- Specifications Bar -->
-      <div class="mt-10 pt-6 border-t border-[#4A2C18]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <span class="text-sm font-extrabold text-[#4A2C18] tracking-normal">
+      <div class="mt-10 pt-6 border-t border-[#3A3F47]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <span class="text-sm font-extrabold text-[#26292E] tracking-normal">
           {{ t('bascoInterlock.specsTitle') }}:
         </span>
 
@@ -308,7 +310,7 @@ function getItemName(item) {
           <span
             v-for="spec in $tm('bascoInterlock.specs')"
             :key="spec"
-            class="paving-dark-hover px-3.5 py-1.5 rounded-lg bg-[#F5EFE6]/90 border-2 border-[#4A2C18]/25 text-xs sm:text-sm font-extrabold text-[#4A2C18] hover:text-[#F5EFE6] tracking-normal transition-all duration-200"
+            class="paving-gray-hover px-3.5 py-1.5 rounded-lg bg-[#E5E7EB]/85 border-2 border-[#3A3F47]/25 text-xs sm:text-sm font-extrabold text-[#26292E] tracking-normal transition-all duration-200"
           >
             {{ spec }}
           </span>
@@ -320,14 +322,36 @@ function getItemName(item) {
 </template>
 
 <style scoped>
-/* Dark hover overlay over hover background with light beige text */
-.paving-dark-hover:hover {
-  background-color: #241309;
-  background-image: linear-gradient(rgba(36, 19, 9, 0.82), rgba(36, 19, 9, 0.82)), var(--hover-bg);
+/* Default card state: site background texture with dark gray text */
+.paving-card-surface {
+  position: relative;
+  background-image: var(--site-bg);
+  background-repeat: repeat;
+  background-size: 420px 420px;
+  background-position: top center;
+  background-color: transparent;
+  color: #26292E;
+}
+
+/* Hover state: hover image with light gray tint and light text */
+.paving-card-surface:hover {
+  background-image: var(--hover-bg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  border-color: #9A5B2A;
-  color: #F5EFE6;
+  background-color: #D1D5DB;
+  border-color: #9CA3AF;
+  color: #F9FAFB;
+}
+
+/* Grayscale hover for secondary button, filter pills, and specs */
+.paving-gray-hover:hover {
+  background-color: #3A3F47;
+  background-image: var(--hover-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-color: #26292E;
+  color: #F3F4F6;
 }
 </style>
