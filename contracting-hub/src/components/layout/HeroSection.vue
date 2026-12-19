@@ -13,10 +13,9 @@ const stats = [
 ];
 
 const quickDivisions = [
-  { key: 'hero.divisions.marble', href: '#marble' },
-  { key: 'hero.divisions.landscape', href: '#landscape' },
-  { key: 'hero.divisions.basco', href: '#basco' },
-  { key: 'hero.divisions.interlock', href: '#interlock' }
+  { key: 'hero.divisions.marble', labelAr: 'الرخام', labelEn: 'Marble', href: '#marble' },
+  { key: 'hero.divisions.landscape', labelAr: 'اللاندسكيب', labelEn: 'Landscape', href: '#landscape' },
+  { key: 'hero.divisions.basco', labelAr: 'باسكو', labelEn: 'Basco', href: '#interlock' }
 ];
 </script>
 
@@ -27,7 +26,7 @@ const quickDivisions = [
       backgroundImage: `url(${heroPatternBg})`,
       '--hover-bg': `url(${hoverBgImg})`
     }"
-    class="relative w-full min-h-fit lg:min-h-[calc(100svh-6.5rem)] flex flex-col lg:flex-row items-center bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#26292E] overflow-hidden"
+    class="relative w-full min-h-fit lg:min-h-[calc(100svh-6.5rem)] flex flex-col lg:flex-row items-center bg-[#bec1c2] bg-repeat bg-[length:380px_380px] sm:bg-[length:460px_460px] bg-top text-[#26292E] overflow-hidden"
   >
     <!-- Soft light wash to calm down heavy texture repetition -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[#F5EFE6]/10" />
@@ -126,7 +125,7 @@ const quickDivisions = [
           :href="item.href"
           class="hero-gray-hover px-4 py-2 rounded-lg bg-[#E5E7EB]/85 border-2 border-[#4B5563]/35 text-[#26292E] text-xs sm:text-sm font-extrabold tracking-normal backdrop-blur-[2px] transition-all duration-200"
         >
-          {{ t(item.key) }}
+          {{ locale === 'ar' ? item.labelAr : item.labelEn }}
         </a>
       </div>
     </div>
@@ -154,13 +153,11 @@ const quickDivisions = [
 
 /* Desktop horizontal seamless dissolve into the marble pattern */
 @media (min-width: 1024px) {
-  /* English (LTR): fades smoothly from left (transparent over text) to right (solid villa) */
   .hero-blend-ltr {
     -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.45) 22%, rgba(0, 0, 0, 0.92) 42%, #000 60%);
     mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.45) 22%, rgba(0, 0, 0, 0.92) 42%, #000 60%);
   }
 
-  /* Arabic (RTL): fades smoothly from right (transparent over text) to left (solid villa) */
   .hero-blend-rtl {
     -webkit-mask-image: linear-gradient(to left, transparent 0%, rgba(0, 0, 0, 0.45) 22%, rgba(0, 0, 0, 0.92) 42%, #000 60%);
     mask-image: linear-gradient(to left, transparent 0%, rgba(0, 0, 0, 0.45) 22%, rgba(0, 0, 0, 0.92) 42%, #000 60%);

@@ -4,6 +4,10 @@ import HeroSection from "./components/layout/HeroSection.vue";
 import AboutSection from "./components/layout/AboutSection.vue";
 import MarbleSection from "./components/layout/MarbleSection.vue";
 import pasco from "./components/layout/BascoInterlockSection.vue";
+import Landscape from "./components/layout/LandscapeSection.vue";
+import contact from "./components/layout/ContactSection.vue";
+import appFooter from "./components/layout/AppFooter.vue";
+
 </script>
 
 <template>
@@ -14,6 +18,9 @@ import pasco from "./components/layout/BascoInterlockSection.vue";
       <AboutSection />
       <MarbleSection />
       <pasco />
+      <Landscape />
+      <contact />
+      <appFooter />
     </main>
   </div>
 </template>

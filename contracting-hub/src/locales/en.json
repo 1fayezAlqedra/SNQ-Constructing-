@@ -17,8 +17,8 @@
   },
   "hero": {
     "badge": "Precision Engineering & Premium Craftsmanship",
-    "title": "Excellence in Marble, Landscape, Basco & Interlock Contracting",
-    "subtitle": "At SNQ Contracting, we combine natural luxury materials with expert execution to deliver timeless facades, paving, and outdoor landscapes.",
+    "title": "Excellence in Marble, Landscape & Basco Contracting",
+    "subtitle": "At SNQ Contracting, we combine natural luxury materials with expert execution to deliver timeless facades, Basco paving, and outdoor landscapes.",
     "primaryCta": "Request Site Visit",
     "secondaryCta": "Explore Our Projects",
     "stats": {
@@ -29,8 +29,7 @@
     "divisions": {
       "marble": "Marble & Granite",
       "landscape": "Landscape Design",
-      "basco": "Basco Works",
-      "interlock": "Interlock Paving"
+      "basco": "Basco"
     }
   },
   "about": {
@@ -148,5 +147,76 @@
       "Calibrated Drainage Slopes",
       "Removable & Reusable Blocks"
     ]
+  },
+  "landscape": {
+    "badge": "Landscape Design",
+    "title": "Architectural Landscape & Outdoor Spaces",
+    "description": "We transform courtyards and entrances into balanced outdoor environments combining greenery, stone pathways, and lighting.",
+    "primaryCta": "Request Landscape Quote",
+    "secondaryCta": "Explore Projects",
+    "viewMore": "View All Landscape Works",
+    "gallery": {
+      "land1": { "name": "Outdoor Pavilion & Garden", "tag": "Featured" },
+      "land2": { "name": "Firepit & Poolside Lounge", "tag": "Landscape" },
+      "land3": { "name": "Stepping Stone Pathway", "tag": "Landscape" },
+      "land4": { "name": "Timber Pergola Lounge", "tag": "Landscape" },
+      "land5": { "name": "Poolside Lawn & Patio", "tag": "Landscape" }
+    },
+    "pillars": {
+      "planning": {
+        "title": "Balanced Master Planning",
+        "desc": "Thoughtful zoning for shade, airflow, and daily flow."
+      },
+      "irrigation": {
+        "title": "Smart Irrigation",
+        "desc": "Even coverage that sustains plants and conserves water."
+      },
+      "lighting": {
+        "title": "Warm Exterior Lighting",
+        "desc": "Highlighting stone and foliage after dusk."
+      }
+    }
+  },
+  "contactCta": {
+    "badge": "Contact Us",
+    "title": "Responsive Customer Care From Concept to Handover",
+    "description": "Our team answers your questions, helps you pick the right finish, and schedules site visits with zero friction.",
+    "cta": "Go to Contact Page",
+    "imageAlt": "SNQ Contracting customer support",
+    "contactPath": "/contact",
+    "highlights": {
+      "fastReply": "Fast replies & direct follow-up",
+      "guidance": "Technical guidance before work"
+    }
+  },
+  "footer": {
+    "brandTitle": "SNQ Contracting — Architectural Execution",
+    "brandDesc": "Specialized divisions for Marble & Granite, Basco, and Landscape crafted with precision.",
+    "linksTitle": "Quick Links",
+    "locationTitle": "Location",
+    "locationText": "Head Office — Contact us for exact branch pins",
+    "openMap": "Open in Maps",
+    "linkedinTooltip": "LinkedIn — SNQ Contracting",
+    "rights": "All rights reserved.",
+    "links": {
+      "about": "About",
+      "marble": "Marble & Granite",
+      "basco": "Basco",
+      "landscape": "Landscape",
+      "projects": "Projects",
+      "contact": "Contact Us"
+    },
+    "channels": {
+      "instagram": "Instagram",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook",
+      "phones": "Phone Numbers",
+      "tiktok": "TikTok"
+    },
+    "divisions": {
+      "marble": "Marble & Granite",
+      "basco": "Basco",
+      "landscape": "Landscape"
+    }
   }
 }
